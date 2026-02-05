@@ -24,6 +24,13 @@ const TodoList = () => {
 
     return (
         <div className="space-y-3 mt-4">
+            {todos.length === 0 && (
+                <p className="text-center text-sm text-gray-500 mt-6">
+                    You’re all caught up! 🎉
+                    Add a new task to get started.
+                </p>
+            )}
+
             {todos.map((todo) => (
                 <div
                     key={todo.id}
